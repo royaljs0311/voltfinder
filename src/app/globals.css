@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html{
+    @apply overflow-hidden;
+}
+
+body {
+  @apply bg-slate-100 w-screen h-dvh;
+}
+
+ol{
+    @apply list-decimal list-inside space-y-2;
+}
+
+.pulse-dot {
+    animation: animatePulseDot 1s infinite;
+}
+
+@keyframes animatePulseDot {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.beta-badge:before {
+    content: 'Beta';
+    @apply bg-teal-500 text-white text-xs font-bold rounded-full px-2 py-0.5 absolute -bottom-3 mx-auto;
+}
+
+.beta-badge {
+    @apply relative;
+}
+
+
